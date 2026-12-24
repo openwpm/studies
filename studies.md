@@ -1,6 +1,6 @@
 # Studies using OpenWPM
 
-As of July 2026 OpenWPM has been used in 137 studies.
+As of July 2026 OpenWPM has been used in 131 studies.
 
 Year | Venue | Study
 -----|-------|------
@@ -74,19 +74,16 @@ Year | Venue | Study
 2020 | WEIS | [The Impact of the GDPR on Content Providers](https://weis2020.econinfosec.org/wp-content/uploads/sites/8/2020/06/weis20-final43.pdf)
 2020 | PhD Thesis, University of Michigan | [Enhancing System Transparency, Trust, and Privacy with Internet Measurement](https://benvds.com/papers/dissertation.pdf)
 2020 | Preprint | [Tracking Measurement Obfuscations from SourceURL](https://arxiv.org/pdf/2005.10392)
-2020 | Bachelor Thesis, University of Edinburgh | [Measuring the Cookie-Setting Behaviour of Web Pages Showing Privacy Warnings](https://project-archive.inf.ed.ac.uk/ug4/20201889/ug4_proj.pdf)
 2020 | Master Thesis, Concordia University | [A Large-Scale Evaluation of Privacy Practices of Public WiFi Captive Portals](https://users.encs.concordia.ca/~mmannan/student-resources/Thesis-MASc-AliSuzan-2020.pdf)
 2020 | IEEE Globecom | [A machine learning approach for detecting CNAME cloaking-based tracking on the Web](https://arxiv.org/pdf/2009.14330.pdf)
 2021 | NDSS | [Reining in the Web’s Inconsistencies with Site Policy](https://swag.cispa.saarland/papers/calzavara2021reining.pdf)
 2021 | PETS | [Unveiling Web Fingerprinting in the Wild Via Code Mining and Machine Learning](https://doi.org/10.2478/popets-2021-0004)
 2021 | IEEE S&P | [Fingerprinting the Fingerprinters: Learning to Detect Browser Fingerprinting Behaviors](https://arxiv.org/abs/2008.04480)
-2021 | IEEE S&P | [Detecting Filter List Evasion With Event-Loop-Turn Granularity JavaScript Signatures](https://doi.org/10.1109/SP40001.2021.00007) ([preprint](https://arxiv.org/abs/2005.11910))
 2021 | IFIP SEC | [Accept All: The Landscape of Cookie Banners in Greece and the UK](https://arxiv.org/pdf/2104.05750)
 2021 | ICWSM | [Under the Spotlight: Web Tracking in Indian Partisan News Websites](https://arxiv.org/pdf/2102.03656)
 2021 | ACM WebSci | [Differential Tracking Across Topical Webpages of Indian News Media](https://arxiv.org/pdf/2103.04442)
 2021 | PETS | [A Calculus of Tracking: Theory and Practice](https://www.petsymposium.org/2021/files/papers/issue2/popets-2021-0027.pdf)
 2021 | WPES | [Cookie Banners, What’s the Purpose? Analyzing Cookie Banner Text Through a Legal Lens](https://arxiv.org/pdf/2110.02597)
-2021 | WWW | [Towards Realistic and Reproducible Web Crawl Measurements](https://doi.org/10.1145/3442381.3450050) ([preprint](https://web.archive.org/web/20241102050440/https://www.doc.ic.ac.uk/~livshits/papers/pdf/www21a.pdf))
 2021 | PhD Thesis, Princeton University | [Identifying and Measuring Manipulative User Interfaces at Scale on the Web](https://dataspace.princeton.edu/handle/88435/dsp012f75rc09f)
 2021 | Bachelor Thesis, Radboud University | [Cookie Compliance of Dutch Hospital Websites](https://www.cs.ru.nl/bachelors-theses/2021/Alessandra_van_Veen___4683382___Cookie_Compliance_of_Dutch_Hospital_Websites.pdf)
 2021 | Excel@FIT | [Platform for measurement of JavaScript APIs usage on a web](http://excel.fit.vutbr.cz/submissions/2021/015/15.pdf)
@@ -103,10 +100,8 @@ Year | Venue | Study
 2022 | WTMC | [Got Sick and Tracked: Privacy Analysis of Hospital Websites](http://users.encs.concordia.ca/~mmannan/publications/hospitals-privacy-wtmc22.pdf)
 2022 | DPM | [No salvation from trackers: Privacy analysis of religious websites and mobile apps](https://users.encs.concordia.ca/~mmannan/publications/Religious-sites-DPM2022.pdf)
 2022 | USENIX Security | [KHALEESI: Breaker of Advertising and Tracking Request Chains](https://web.cs.ucdavis.edu/~zubair/files/khaleesi-usec2022.pdf)
-2022 | USENIX Security | [Leaky Forms: A Study of Email and Password Exfiltration Before Form Submission](https://www.usenix.org/system/files/sec22-senol.pdf)
 2022 | PETS | [My Cookie is a phoenix: detection, measurement, and lawfulness of cookie respawning with browser fingerprinting](https://petsymposium.org/popets/2022/popets-2022-0063.pdf)
 2022 | Computers & Security | [Privacy Protection of China's Top Websites: A Multi-layer Privacy Measurement via Network Behaviours and Privacy Policies](https://www.sciencedirect.com/science/article/pii/S0167404822000050)
-2022 | Master Thesis, Radboud University | [Evading the Policy: a measurement on referrer policy circumvention in 3k e-commerce websites](https://www.cs.ru.nl/masters-theses/2022/T_van_Ouwerkerk___Evading_the_policy:_a_measurement_on_referrer_policy_circumvention_in_3k_e-commerce_websites.pdf)
 2022 | PhD Thesis, ETH Zurich | [Automated Detection of GDPR Violations in Cookie Notices Using Machine Learning](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/575741/1/BouhoulaAhmed.pdf)
 2023 | USENIX Security | [Glowing in the Dark Uncovering IPv6 Address Discovery and Scanning Strategies in the Wild](https://arxiv.org/pdf/2210.02522)
 2023 | CCS | [COOKIEGRAPH: Understanding and Detecting First-Party Tracking Cookies](https://dl.acm.org/doi/epdf/10.1145/3576915.3616586)
@@ -117,7 +112,6 @@ Year | Venue | Study
 2023 | PETS | [Evaluating practical QUIC website fingerprinting defenses for the masses](https://petsymposium.org/popets/2023/popets-2023-0099.pdf)
 2023 | PETS | [Comparing Large-Scale Privacy and Security Notifications](https://swag.cispa.saarland/papers/utz2023notifications.pdf)
 2023 | NordSec | [No Place to Hide: Privacy Exposure in Anti-Stalkerware Apps and Support Websites](http://users.encs.concordia.ca/~mmannan/publications/IPV-helper-privacy-Nordsec2023.pdf)
-2023 | Master Thesis, Radboud University | [leak-detect: Automatic login form leakage detection for website administrators and researchers](https://www.cs.ru.nl/masters-theses/2023/S_Wallis_de_Vries___Leak-detect:_automatic_login_form_leakage_detection_for_website_administrators_and_researchers.pdf)
 2023 | PAM | [Exploring the Cookieverse: A Multi-Perspective Analysis of Web Cookies](https://arxiv.org/pdf/2302.05353)
 2024 | USENIX Security | [Automated, Large-Scale Analysis of Cookie Notice Compliance](https://www.usenix.org/system/files/usenixsecurity24-bouhoula.pdf)
 2024 | PETS | [Opted Out, Yet Tracked: Are Regulations Enough to Protect Your Privacy?](https://petsymposium.org/popets/2024/popets-2024-0016.pdf)
