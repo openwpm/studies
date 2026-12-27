@@ -1,0 +1,1 @@
+[studies.md](studies.md) contains a list of papers that use OpenWPM. If your paper is using OpenWPM please feel free to add yourself. If your paper just references OpenWPM and has been accidentally included, please open a PR or issue and we will get this fixed asap
