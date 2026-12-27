@@ -102,7 +102,7 @@ Year | Venue | Study
 2022 | USENIX Security | [KHALEESI: Breaker of Advertising and Tracking Request Chains](https://web.cs.ucdavis.edu/~zubair/files/khaleesi-usec2022.pdf)
 2022 | PETS | [My Cookie is a phoenix: detection, measurement, and lawfulness of cookie respawning with browser fingerprinting](https://petsymposium.org/popets/2022/popets-2022-0063.pdf)
 2022 | Computers & Security | [Privacy Protection of China's Top Websites: A Multi-layer Privacy Measurement via Network Behaviours and Privacy Policies](https://www.sciencedirect.com/science/article/pii/S0167404822000050)
-2022 | PhD Thesis, ETH Zurich | [Automated Detection of GDPR Violations in Cookie Notices Using Machine Learning](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/575741/1/BouhoulaAhmed.pdf)
+2022 | Master Thesis, ETH Zurich | [Automated Detection of GDPR Violations in Cookie Notices Using Machine Learning](https://doi.org/10.3929/ethz-b-000575741)
 2023 | USENIX Security | [Glowing in the Dark Uncovering IPv6 Address Discovery and Scanning Strategies in the Wild](https://arxiv.org/pdf/2210.02522)
 2023 | CCS | [COOKIEGRAPH: Understanding and Detecting First-Party Tracking Cookies](https://dl.acm.org/doi/epdf/10.1145/3576915.3616586)
 2023 | PhD Thesis, University of Trento | [Leveraging Security Data for a Quantitative Evaluation of Security Mitigation Strategies](https://iris.unitn.it/bitstream/11572/374972/1/ditizio-thesis.pdf)
@@ -127,13 +127,13 @@ Year | Venue | Study
 2025 | FOCI | [Probing the third-party infrastructure of digital news on the Web](https://petsymposium.org/foci/2025/foci-2025-0017.pdf)
 2025 | PLOS ONE | [Analysis of web tracking and geolocation of German-language health websites](https://journals.plos.org/plosone/article%3Fid%3D10.1371/journal.pone.0323462)
 2025 | IMC | [FP-Inconsistent: Measurement and Analysis of Fingerprint Inconsistencies in Evasive Bot Traffic](https://hariv.github.io/files/fpinconsistent.pdf)
-2025 | arXiv | [The WASM Cloak: Evaluating Browser Fingerprinting Defenses Under WebAssembly based Obfuscation](https://arxiv.org/pdf/2508.21219)
 2025 | PETS | [Web Privacy based on Contextual Integrity: Measuring the Collapse of Online Contexts](https://arxiv.org/pdf/2412.16246)
 2025 | PETS | [Understanding Regional Filter Lists: Efficacy and Impact](https://petsymposium.org/popets/2025/popets-2025-0063.pdf)
 2025 | arXiv | [Digital Gatekeeping: An Audit of Search Engine Results shows tailoring of queries on the Israel-Palestine Conflict](https://arxiv.org/pdf/2502.04266)
 2025 | PETS | [Unmasking the Shadows: A Cross-Country Study of Online Tracking in Illegal Movie Streaming Services](https://petsymposium.org/popets/2025/popets-2025-0053.pdf)
 2025 | WWW | [The First Early Evidence of the Privacy-Invasive Use of Browser Fingerprinting for Online Tracking](https://arxiv.org/pdf/2409.15656)
 2025 | WPES | [Exploring the Enforcement of Cookie Notices across Continents: An Empirical Study](https://hal.science/hal-05315594v1/file/Exploring_the_Enforcement_of_Cookie_Notices_across_Continents__An_Empirical_Study-WPES25.pdf)
+2026 | RAID | [To WASM or Not to WASM: Evaluation of Browser Fingerprinting Defenses Under WASM based Obfuscation](https://arxiv.org/pdf/2508.21219)
 2026 | ICWSM | [Turning Trust to Transactions: Tracking Affiliate Marketing and FTC Compliance in YouTube's Influencer Economy](https://ojs.aaai.org/index.php/ICWSM/article/view/42748/50308)
 
 
